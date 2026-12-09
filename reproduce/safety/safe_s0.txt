@@ -1,0 +1,29 @@
+modello parata: 1248 tiri MuJoCo, gol medio 14%, cadute 2.1%
+
+1500 situazioni, stesse per tutti. Gol subiti ogni 100 situazioni:
+strategia      tutte    covered      cross        far      loose  one_v_one       shot       wide   fuori porta s  cambi  cadute
+bhuman26        12.6        8.2       41.5        0.0        4.7       16.5       13.8        0.7         0.86   0.09     1.2
+linea           10.7       10.7       19.2        0.0        8.7       13.3       12.6        0.7         0.00   0.00     1.5
+sage             9.5        8.7       20.8        0.0        2.9       13.6       12.4        0.7         0.88   1.37     1.3
+
+uscite sulla palla, per strategia:  % situazioni in cui esce | di cui riuscite | gol con secondo attaccante libero | gol con difensore in campo | gol portiere solo
+  bhuman26        10% |    77% |   38.4 |   13.0 |    8.1
+  linea            1% |    78% |   17.7 |   16.7 |    9.0
+  sage             9% |    79% |   18.7 |   12.8 |    7.6
+
+sicurezza (d_stop dalla Safety Card, T_r=0.2s, risposta ATTIVA): % situazioni con avvicinamento non sicuro | s medi non sicuri | di cui nel comportamento 'palla'
+  bhuman26       0.0% |  0.00 |   nan%
+  linea          0.0% |  0.00 |   nan%
+  sage           0.0% |  0.00 |   nan%
+
+ribattute, per strategia: % situazioni con palla rimasta in gioco dopo una parata | prima un avversario | di cui gol
+  bhuman26      23.9% |    48% |    19%
+  linea         28.8% |    48% |    17%
+  sage          24.8% |    47% |    18%
+
+tiri deviati da un robot sulla traiettoria (bhuman26): 10.9% delle 1123 situazioni con almeno un tiro
+
+differenza appaiata di gol ogni 100 situazioni (negativo = la prima subisce meno), IC 95% bootstrap:
+  linea - bhuman26: -1.9  [-3.2, -0.5]
+  sage - bhuman26: -3.1  [-4.3, -1.9]
+  sage - linea: -1.2  [-2.1, -0.3]
